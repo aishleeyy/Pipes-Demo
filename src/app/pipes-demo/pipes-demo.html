@@ -1,0 +1,74 @@
+<div class="container">
+  <header class="header">
+    <h1 class="title">Pipes Demo</h1>
+    <p class="subtitle">Angular Pipes Demonstration</p>
+    <p class="creator">Created by Aishley Bundalian</p>
+  </header>
+
+  <section class="card">
+    <div class="card-header">Date Pipe</div>
+    <div class="card-content">
+      <p class="result">{{presentDate | date: 'fullDate' | uppercase}}</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">Currency Pipe</div>
+    <div class="card-content">
+      <p class="label">USD Format:</p>
+      <p class="result">{{price | currency:'USD':true}}</p>
+      <p class="label">INR Format:</p>
+      <p class="result">{{price | currency:'INR'}}</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">Slice Pipe</div>
+    <div class="card-content">
+      <p class="label">Original: {{Fruits}}</p>
+      <p class="label">Start index (2): <span class="result">{{Fruits | slice:2}}</span></p>
+      <p class="label">Range (0-4): <span class="result">{{Fruits | slice:0:4}}</span></p>
+      <p class="label">Negative (-2): <span class="result">{{Fruits | slice:-2}}</span></p>
+      <p class="label">Negative range (-3:-2): <span class="result">{{Fruits | slice:-3:-2}}</span></p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">Decimal Pipe</div>
+    <div class="card-content">
+      <p class="label">Format 3.1: <span class="result">{{decimalNum1 | number:'3.1'}}</span></p>
+      <p class="label">Format 2.1-4: <span class="result">{{decimalNum1 | number:'2.1-4'}}</span></p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">Lowercase Pipe</div>
+    <div class="card-content">
+      <p class="label">Original: {{mixedCaseText}}</p>
+      <p class="result">{{mixedCaseText | lowercase}}</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">Percent Pipe</div>
+    <div class="card-content">
+      <p class="label">Default: <span class="result">{{percentValue | percent}}</span></p>
+      <p class="label">Custom (2.2-2): <span class="result">{{percentValue | percent:'2.2-2'}}</span></p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">JSON Pipe</div>
+    <div class="card-content">
+      <pre class="json-output">{{user | json}}</pre>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">Async Pipe</div>
+    <div class="card-content">
+      <p class="label">Seconds changing in Time:</p>
+      <p class="result">{{ time$ | async | date:'mediumTime' }}</p>
+    </div>
+  </section>
+</div>
